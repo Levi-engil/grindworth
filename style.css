@@ -27,7 +27,8 @@ body {
   font: 17px/1.55 -apple-system, system-ui, sans-serif;
 }
 header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
-header { padding-top: 24px; padding-bottom: 8px; }
+header { padding-top: 24px; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: baseline; }
+.sprache { font-size: 15px; color: var(--text); }
 .marke { font-weight: 700; font-size: 17px; color: var(--text); text-decoration: none; border-bottom: 3px solid var(--gold); }
 main {
   background: var(--karte);
